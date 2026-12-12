@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secretos / env
+.env
+.env.*
+*.key
+*.pem
+
+# macOS
+.DS_Store
+
+# Salidas generadas por las skills
+redecoracion/output/
+**/productos/
+**/exploracion/
+**/ediciones/
+**/aprobado/
